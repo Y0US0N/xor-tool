@@ -1,0 +1,2 @@
+WINDOWS     : python xor.py example.png key.txt
+LINUX/MACOS : python3 xor.py example.png key.txt
